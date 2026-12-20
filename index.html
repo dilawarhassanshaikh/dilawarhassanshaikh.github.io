@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dilawar Hassan Shaikh | Microsoft Architect</title>
+    <title>Dilawar Hassan Shaikh | Microsoft Cloud Solutions Architect</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;600;700&family=Cascadia+Code&display=swap');
 
@@ -14,20 +14,20 @@
         }
 
         :root {
-            --ms-blue: #0078d4;
-            --ms-dark: #0f1419;
-            --ms-gray: #1a1f2e;
-            --ms-light: #e1dfdd;
-            --accent-cyan: #00d4ff;
-            --accent-purple: #b4a7d6;
-            --sentinel-orange: #ff8c00;
-            --defender-green: #10bc83;
-            --entra-blue: #0072c6;
+            --ms-blue: #285984;
+            --ms-dark: #f3f6fa;
+            --ms-gray: #ffffff;
+            --ms-light: #25364a;
+            --accent-cyan: #244f76;
+            --accent-purple: #52637a;
+            --sentinel-orange: #8b4e17;
+            --defender-green: #246754;
+            --entra-blue: #285984;
         }
 
         body {
             font-family: 'Segoe UI', sans-serif;
-            background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 50%, #0f1419 100%);
+            background: linear-gradient(135deg, #f3f6fa 0%, #ffffff 50%, #f3f6fa 100%);
             color: var(--ms-light);
             overflow-x: hidden;
             line-height: 1.6;
@@ -41,10 +41,9 @@
             width: 100%;
             height: 100%;
             background-image: 
-                linear-gradient(rgba(0, 120, 212, 0.1) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(0, 120, 212, 0.1) 1px, transparent 1px);
+                linear-gradient(rgba(40, 89, 132, 0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(40, 89, 132, 0.1) 1px, transparent 1px);
             background-size: 50px 50px;
-            animation: gridMove 20s linear infinite;
             z-index: 0;
             opacity: 0.3;
         }
@@ -72,7 +71,6 @@
             background: var(--ms-blue);
             border-radius: 50%;
             opacity: 0.6;
-            animation: float 10s infinite ease-in-out;
         }
 
         @keyframes float {
@@ -90,20 +88,19 @@
 
         /* Header Section */
         header {
-            background: linear-gradient(135deg, rgba(0, 120, 212, 0.15) 0%, rgba(26, 31, 46, 0.9) 100%);
+            background: linear-gradient(135deg, rgba(40, 89, 132, 0.15) 0%, #ffffff 100%);
             backdrop-filter: blur(10px);
             border: 2px solid var(--ms-blue);
             border-radius: 15px;
             margin: 30px 0;
-            box-shadow: 0 10px 40px rgba(0, 120, 212, 0.3);
-            animation: fadeInDown 1s ease-out;
+            box-shadow: 0 10px 40px rgba(40, 89, 132, 0.2);
             position: relative;
             overflow: hidden;
         }
 
         /* Terminal Bar */
         .terminal-bar {
-            background: rgba(0, 120, 212, 0.2);
+            background: rgba(40, 89, 132, 0.2);
             padding: 10px 20px;
             border-bottom: 1px solid var(--ms-blue);
             display: flex;
@@ -138,8 +135,7 @@
             right: -50%;
             width: 200%;
             height: 200%;
-            background: radial-gradient(circle, rgba(0, 120, 212, 0.1) 0%, transparent 70%);
-            animation: pulse 4s ease-in-out infinite;
+            background: radial-gradient(circle, rgba(40, 89, 132, 0.1) 0%, transparent 70%);
         }
 
         @keyframes pulse {
@@ -171,13 +167,12 @@
             border: 4px solid var(--ms-blue);
             margin: 0 auto 20px;
             display: block;
-            box-shadow: 0 0 30px rgba(0, 120, 212, 0.5);
-            animation: glow 2s ease-in-out infinite alternate;
+            box-shadow: 0 0 30px rgba(40, 89, 132, 0.2);
         }
 
         @keyframes glow {
-            from { box-shadow: 0 0 20px rgba(0, 120, 212, 0.5); }
-            to { box-shadow: 0 0 40px rgba(0, 120, 212, 0.8); }
+            from { box-shadow: 0 0 20px rgba(40, 89, 132, 0.2); }
+            to { box-shadow: 0 0 40px rgba(40, 89, 132, 0.2); }
         }
 
         h1 {
@@ -213,7 +208,7 @@
         }
 
         .badge {
-            background: rgba(0, 120, 212, 0.2);
+            background: rgba(40, 89, 132, 0.2);
             border: 1px solid var(--ms-blue);
             padding: 8px 20px;
             border-radius: 25px;
@@ -225,9 +220,9 @@
         }
 
         .badge:hover {
-            background: rgba(0, 120, 212, 0.4);
+            background: rgba(40, 89, 132, 0.2);
             transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0, 120, 212, 0.4);
+            box-shadow: 0 5px 15px rgba(40, 89, 132, 0.2);
         }
 
         /* Navigation */
@@ -269,19 +264,18 @@
 
         nav a:hover {
             color: white;
-            box-shadow: 0 5px 20px rgba(0, 120, 212, 0.5);
+            box-shadow: 0 5px 20px rgba(40, 89, 132, 0.2);
             transform: translateY(-2px);
         }
 
         /* Section Styling */
         .section {
-            background: rgba(26, 31, 46, 0.6);
+            background: #ffffff;
             backdrop-filter: blur(10px);
-            border: 1px solid rgba(0, 120, 212, 0.2);
+            border: 1px solid rgba(40, 89, 132, 0.2);
             border-radius: 15px;
             padding: 40px;
             margin: 30px 0;
-            animation: fadeInUp 0.8s ease-out backwards;
         }
 
         @keyframes fadeInUp {
@@ -319,7 +313,7 @@
         }
 
         .stat-card {
-            background: linear-gradient(135deg, rgba(0, 120, 212, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
+            background: linear-gradient(135deg, rgba(40, 89, 132, 0.1) 0%, rgba(36, 79, 118, 0.08) 100%);
             border: 1px solid var(--ms-blue);
             border-radius: 12px;
             padding: 30px;
@@ -336,7 +330,7 @@
             left: -50%;
             width: 200%;
             height: 200%;
-            background: linear-gradient(45deg, transparent, rgba(0, 120, 212, 0.1), transparent);
+            background: linear-gradient(45deg, transparent, rgba(40, 89, 132, 0.1), transparent);
             transform: rotate(45deg);
             transition: all 0.5s;
         }
@@ -347,7 +341,7 @@
 
         .stat-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 10px 30px rgba(0, 120, 212, 0.4);
+            box-shadow: 0 10px 30px rgba(40, 89, 132, 0.2);
             border-color: var(--accent-cyan);
         }
 
@@ -373,17 +367,17 @@
         }
 
         .skill-category {
-            background: rgba(0, 120, 212, 0.05);
-            border: 1px solid rgba(0, 120, 212, 0.3);
+            background: rgba(40, 89, 132, 0.05);
+            border: 1px solid rgba(40, 89, 132, 0.2);
             border-radius: 12px;
             padding: 30px;
             transition: all 0.3s ease;
         }
 
         .skill-category:hover {
-            background: rgba(0, 120, 212, 0.15);
+            background: rgba(40, 89, 132, 0.15);
             transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0, 120, 212, 0.3);
+            box-shadow: 0 10px 25px rgba(40, 89, 132, 0.2);
         }
 
         .skill-category h3 {
@@ -396,7 +390,7 @@
         }
 
         .skill-item {
-            background: rgba(0, 120, 212, 0.1);
+            background: rgba(40, 89, 132, 0.1);
             padding: 12px 20px;
             margin: 10px 0;
             border-radius: 8px;
@@ -408,7 +402,7 @@
         }
 
         .skill-item:hover {
-            background: rgba(0, 120, 212, 0.2);
+            background: rgba(40, 89, 132, 0.2);
             transform: translateX(10px);
             border-left-color: var(--accent-cyan);
         }
@@ -422,8 +416,8 @@
         }
 
         .repo-card {
-            background: linear-gradient(135deg, rgba(0, 120, 212, 0.08) 0%, rgba(26, 31, 46, 0.8) 100%);
-            border: 1px solid rgba(0, 120, 212, 0.3);
+            background: linear-gradient(135deg, rgba(40, 89, 132, 0.08) 0%, #ffffff 100%);
+            border: 1px solid rgba(40, 89, 132, 0.2);
             border-radius: 15px;
             padding: 30px;
             transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -438,7 +432,7 @@
             left: -100%;
             width: 100%;
             height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(0, 120, 212, 0.2), transparent);
+            background: linear-gradient(90deg, transparent, rgba(40, 89, 132, 0.2), transparent);
             transition: left 0.5s;
         }
 
@@ -449,7 +443,7 @@
         .repo-card:hover {
             transform: translateY(-10px);
             border-color: var(--accent-cyan);
-            box-shadow: 0 15px 40px rgba(0, 120, 212, 0.4);
+            box-shadow: 0 15px 40px rgba(40, 89, 132, 0.2);
         }
 
         .repo-header {
@@ -492,7 +486,7 @@
         .repo-link:hover {
             background: var(--accent-cyan);
             transform: scale(1.05);
-            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.5);
+            box-shadow: 0 5px 20px rgba(36, 79, 118, 0.08);
         }
 
         /* Publications Section */
@@ -504,8 +498,8 @@
         }
 
         .publication-item {
-            background: rgba(0, 120, 212, 0.05);
-            border: 1px solid rgba(0, 120, 212, 0.3);
+            background: rgba(40, 89, 132, 0.05);
+            border: 1px solid rgba(40, 89, 132, 0.2);
             border-left: 5px solid var(--defender-green);
             border-radius: 10px;
             padding: 25px;
@@ -517,9 +511,9 @@
         }
 
         .publication-item:hover {
-            background: rgba(0, 120, 212, 0.15);
+            background: rgba(40, 89, 132, 0.15);
             transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0, 120, 212, 0.3);
+            box-shadow: 0 10px 25px rgba(40, 89, 132, 0.2);
         }
 
         .pub-title {
@@ -533,7 +527,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(16, 188, 131, 0.2);
+            background: rgba(36, 103, 84, 0.14);
             padding: 8px 15px;
             border-radius: 5px;
             color: var(--defender-green);
@@ -545,14 +539,14 @@
         }
 
         .pub-doi:hover {
-            background: rgba(16, 188, 131, 0.4);
+            background: rgba(36, 103, 84, 0.14);
             transform: scale(1.05);
         }
 
         /* Certification Cards */
         .cert-card {
-            background: linear-gradient(135deg, rgba(0, 120, 212, 0.08) 0%, rgba(26, 31, 46, 0.8) 100%);
-            border: 1px solid rgba(0, 120, 212, 0.3);
+            background: linear-gradient(135deg, rgba(40, 89, 132, 0.08) 0%, #ffffff 100%);
+            border: 1px solid rgba(40, 89, 132, 0.2);
             border-radius: 15px;
             padding: 30px;
             transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -567,7 +561,7 @@
             left: -100%;
             width: 100%;
             height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(0, 120, 212, 0.2), transparent);
+            background: linear-gradient(90deg, transparent, rgba(40, 89, 132, 0.2), transparent);
             transition: left 0.5s;
         }
 
@@ -578,7 +572,7 @@
         .cert-card:hover {
             transform: translateY(-10px);
             border-color: var(--accent-cyan);
-            box-shadow: 0 15px 40px rgba(0, 120, 212, 0.4);
+            box-shadow: 0 15px 40px rgba(40, 89, 132, 0.2);
         }
 
         .cert-header {
@@ -595,7 +589,7 @@
             border-radius: 8px;
             font-weight: 700;
             font-size: 1.1rem;
-            box-shadow: 0 4px 15px rgba(0, 120, 212, 0.4);
+            box-shadow: 0 4px 15px rgba(40, 89, 132, 0.2);
             min-width: 100px;
             text-align: center;
         }
@@ -621,7 +615,7 @@
         }
 
         .mitre-tactic {
-            background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%);
+            background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%);
             border: 1px solid var(--sentinel-orange);
             border-radius: 10px;
             padding: 20px;
@@ -631,9 +625,9 @@
         }
 
         .mitre-tactic:hover {
-            background: linear-gradient(135deg, rgba(255, 140, 0, 0.2) 0%, rgba(26, 31, 46, 0.9) 100%);
+            background: linear-gradient(135deg, rgba(139, 78, 23, 0.12) 0%, #ffffff 100%);
             transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(255, 140, 0, 0.3);
+            box-shadow: 0 10px 25px rgba(139, 78, 23, 0.12);
         }
 
         .mitre-id {
@@ -652,8 +646,8 @@
         }
 
         .contact-card {
-            background: rgba(0, 120, 212, 0.08);
-            border: 1px solid rgba(0, 120, 212, 0.3);
+            background: rgba(40, 89, 132, 0.08);
+            border: 1px solid rgba(40, 89, 132, 0.2);
             border-radius: 12px;
             padding: 30px;
             text-align: center;
@@ -664,9 +658,9 @@
         }
 
         .contact-card:hover {
-            background: rgba(0, 120, 212, 0.15);
+            background: rgba(40, 89, 132, 0.15);
             transform: translateY(-8px);
-            box-shadow: 0 10px 30px rgba(0, 120, 212, 0.4);
+            box-shadow: 0 10px 30px rgba(40, 89, 132, 0.2);
             border-color: var(--accent-cyan);
         }
 
@@ -693,8 +687,8 @@
             text-align: center;
             padding: 50px 0;
             margin-top: 60px;
-            border-top: 1px solid rgba(0, 120, 212, 0.3);
-            color: rgba(225, 223, 221, 0.6);
+            border-top: 1px solid rgba(40, 89, 132, 0.2);
+            color: #52637a;
         }
 
         .footer-quote {
@@ -735,12 +729,12 @@
             font-weight: 600;
             font-size: 1.1rem;
             transition: all 0.3s ease;
-            box-shadow: 0 5px 20px rgba(0, 120, 212, 0.4);
+            box-shadow: 0 5px 20px rgba(40, 89, 132, 0.2);
         }
 
         .btn-primary:hover {
             transform: translateY(-3px);
-            box-shadow: 0 8px 30px rgba(0, 120, 212, 0.6);
+            box-shadow: 0 8px 30px rgba(40, 89, 132, 0.2);
         }
 
         /* Blockquote Styling */
@@ -748,7 +742,7 @@
             max-width: 900px;
             margin: 0 auto 40px;
             padding: 30px 40px;
-            background: linear-gradient(135deg, rgba(26, 31, 46, 0.8) 0%, rgba(0, 120, 212, 0.05) 100%);
+            background: linear-gradient(135deg, #ffffff 0%, rgba(40, 89, 132, 0.05) 100%);
             border-left: 4px solid var(--accent-cyan);
             border-radius: 0 15px 15px 0;
             box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
@@ -758,7 +752,7 @@
         .social-proof::before {
             content: '\201C';
             font-size: 6rem;
-            color: rgba(0, 120, 212, 0.2);
+            color: rgba(40, 89, 132, 0.2);
             position: absolute;
             top: -20px;
             left: 20px;
@@ -782,26 +776,88 @@
             font-weight: 600;
             text-align: right;
         }
+
+        /* Light portfolio theme */
+        html { color-scheme: light; scroll-behavior: smooth; }
+        body { background: #f4f6f9; }
+        header {
+            border: 1px solid #d5dfeb;
+            border-radius: 18px;
+            background: linear-gradient(145deg, #f8fbff 0%, #ffffff 72%);
+            box-shadow: 0 10px 32px rgba(30, 53, 80, 0.08);
+        }
+        header::before, nav a::before, .stat-card::before, .repo-card::before, .cert-card::before { display: none; }
+        .portfolio-kicker {
+            padding: 16px 14px;
+            text-align: center;
+            color: #52637a;
+            background: #eef3f8;
+            border-bottom: 1px solid #dce4ee;
+            font-size: 0.79rem;
+            letter-spacing: 0.09em;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .header-content { padding: clamp(24px, 5vw, 58px) clamp(16px, 5vw, 50px) 0; }
+        .profile-image { border: 3px solid #fff; box-shadow: 0 2px 12px rgba(31, 57, 86, 0.15); }
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            line-height: 1.15;
+            color: #182e47;
+            background: none;
+            -webkit-text-fill-color: currentColor;
+        }
+        .tagline { font-size: clamp(1rem, 2vw, 1.3rem); font-weight: 600; }
+        .subtitle { color: #52637a; }
+        .badge { color: #244f76; background: #edf3f9; border-color: #d8e3ef; }
+        .badge:hover { background: #e5eef7; }
+        nav { gap: 10px; padding: 22px 18px 28px; }
+        nav a { color: #244f76; background: #fff; border: 1px solid #d5dfeb; padding: 9px 16px; }
+        nav a:hover { color: #182e47; background: #eaf1f8; }
+        .section { background: #fff; border-color: #dce4ee; box-shadow: 0 2px 10px rgba(30, 53, 80, 0.04); }
+        .section-title { color: #182e47; border-color: #7f9dbc; }
+        .stat-card, .repo-card, .publication-item, .cert-card, .skill-category, .contact-card { background: #f8fafc; border-color: #d7e1ec; }
+        .social-proof { margin: 24px auto 0; background: #f3f7fb; border-color: #91abc4; box-shadow: none; text-align: left; }
+        .social-proof::before { display: none; }
+        .social-proof-author { text-align: left; }
+        .repo-title, .cert-title, .contact-value { overflow-wrap: anywhere; }
+        nav a:hover, .badge:hover, .stat-card:hover, .repo-card:hover, .publication-item:hover,
+        .cert-card:hover, .skill-category:hover, .skill-item:hover, .mitre-tactic:hover, .contact-card:hover,
+        .repo-link:hover, .pub-doi:hover, .btn-primary:hover {
+            transform: none;
+            box-shadow: 0 3px 12px rgba(30, 53, 80, 0.08);
+        }
+        :focus-visible { outline: 2px solid #285984; outline-offset: 3px; }
+        @media (max-width: 768px) {
+            .container { padding: 14px; }
+            header { margin: 12px 0 22px; }
+            .profile-image { width: 112px; height: 112px; }
+            .section { padding: 22px 16px; margin: 18px 0; }
+            .section-title { font-size: 1.8rem; gap: 10px; padding-left: 12px; }
+            nav { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+            .stats-grid, .contact-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
+            .badges { gap: 8px; }
+            .badge { padding: 5px 10px; }
+            .social-proof { padding: 18px; }
+            .social-proof-text { font-size: 1rem; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition: none !important; }
+        }
     </style>
 </head>
 <body>
     <!-- Animated Background -->
-    <div class="grid-background"></div>
-    <div class="particles" id="particles"></div>
 
     <div class="container">
         <!-- Terminal Header -->
         <header>
-            <div class="terminal-bar">
-                <span class="terminal-btn btn-close"></span>
-                <span class="terminal-btn btn-minimize"></span>
-                <span class="terminal-btn btn-maximize"></span>
-                <span class="terminal-title">root@microsoft-security:~$ ./portfolio.sh</span>
-            </div>
+            <div class="portfolio-kicker">Microsoft Cloud · Security · Zero Trust</div>
             <div class="header-content">
                 <img src="./profile.jpg" alt="Dilawar Hassan Shaikh" class="profile-image">
                 <h1>Dilawar Hassan Shaikh</h1>
-                <p class="tagline">Cloud Security Researcher, Microsoft Architect, & FIET Candidate</p>
+                <p class="tagline">Microsoft Cloud Solutions Architect · Cloud Security Researcher · FIET Candidate</p>
                 <p class="subtitle">Specialized in Zero Trust Architecture, Identity Governance, and Cloud-First Enterprise Security.</p>
                 
                 <div class="badges">
@@ -863,7 +919,7 @@
                 About Me
             </h2>
             <p style="font-size: 1.2rem; line-height: 1.9; color: var(--ms-light);">
-                I am a <strong style="color: var(--accent-cyan);">Microsoft Architect</strong> specializing in
+                I am a <strong style="color: var(--accent-cyan);">Microsoft Cloud Solutions Architect</strong> specializing in
                 <strong style="color: var(--defender-green);">Zero Trust security architectures</strong> for enterprise and 
                 regulated environments. My work focuses on <strong style="color: var(--ms-blue);">identity protection, 
                 conditional access, device trust, and modern workplace security</strong> across Microsoft cloud platforms.
@@ -896,9 +952,9 @@
                         Generates JSON + HTML reports with baseline evaluation framework.
                     </p>
                     <div style="display: flex; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">PowerShell</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft Graph</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Zero Trust</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">PowerShell</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft Graph</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Zero Trust</span>
                     </div>
                     <a href="https://github.com/dilawarhassanshaikh/m365-tenant-baseline-reporter" class="repo-link" target="_blank">
                         📁 View Repository →
@@ -916,9 +972,9 @@
                         CISA/NIST-style compliance reports for AI governance.
                     </p>
                     <div style="display: flex; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">PowerShell</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Entra ID</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">AI Security</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">PowerShell</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Entra ID</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">AI Security</span>
                     </div>
                     <a href="https://github.com/dilawarhassanshaikh/entra-ai-agent-monitor" class="repo-link" target="_blank">
                         📁 View Repository →
@@ -936,9 +992,9 @@
                         architectural patterns and best practices for Microsoft Security stack.
                     </p>
                     <div style="display: flex; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Architecture</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft 365</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Documentation</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Architecture</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft 365</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Documentation</span>
                     </div>
                     <a href="https://github.com/dilawarhassanshaikh/cloud-architecture-portfolio" class="repo-link" target="_blank">
                         📁 View Repository →
@@ -955,9 +1011,9 @@
                         and operational playbooks for extended detection and response across Microsoft's security stack.
                     </p>
                     <div style="display: flex; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Defender XDR</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Threat Detection</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft Security</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Defender XDR</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Threat Detection</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft Security</span>
                     </div>
                     <a href="https://github.com/dilawarhassanshaikh/microsoft-defender-xdr" class="repo-link" target="_blank">
                         📁 View Repository →
@@ -974,9 +1030,9 @@
                         and get a predicted grant/block outcome, helping teams validate Zero Trust policies before deployment.
                     </p>
                     <div style="display: flex; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Python</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Conditional Access</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Zero Trust</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Python</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Conditional Access</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Zero Trust</span>
                     </div>
                     <a href="https://github.com/dilawarhassanshaikh/entra-conditional-access-simulator" class="repo-link" target="_blank">
                         📁 View Repository →
@@ -993,9 +1049,9 @@
                         MITRE ATT&CK framework for threat-informed defense.
                     </p>
                     <div style="display: flex; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">KQL</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft Sentinel</span>
-                        <span class="tag" style="background: rgba(0, 120, 212, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">MITRE ATT&CK</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">KQL</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">Microsoft Sentinel</span>
+                        <span class="tag" style="background: rgba(40, 89, 132, 0.2); padding: 5px 12px; border-radius: 5px; font-size: 0.85rem;">MITRE ATT&CK</span>
                     </div>
                     <a href="https://github.com/dilawarhassanshaikh/sentinel-kql-detection-library" class="repo-link" target="_blank">
                         📁 View Repository →
@@ -1222,51 +1278,51 @@
                         comprehensive adversary behavior coverage across the attack lifecycle.
                     </p>
                     <div class="mitre-grid">
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0001</div>
                             <div style="font-size: 0.85rem;">Initial Access</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0002</div>
                             <div style="font-size: 0.85rem;">Execution</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0003</div>
                             <div style="font-size: 0.85rem;">Persistence</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0004</div>
                             <div style="font-size: 0.85rem;">Privilege Escalation</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0005</div>
                             <div style="font-size: 0.85rem;">Defense Evasion</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0006</div>
                             <div style="font-size: 0.85rem;">Credential Access</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0007</div>
                             <div style="font-size: 0.85rem;">Discovery</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0008</div>
                             <div style="font-size: 0.85rem;">Lateral Movement</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0009</div>
                             <div style="font-size: 0.85rem;">Collection</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0010</div>
                             <div style="font-size: 0.85rem;">Exfiltration</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0011</div>
                             <div style="font-size: 0.85rem;">Command & Control</div>
                         </div>
-                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(26, 31, 46, 0.8) 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
+                        <div class="mitre-tactic" style="background: linear-gradient(135deg, rgba(139, 78, 23, 0.1) 0%, #ffffff 100%); border: 1px solid var(--sentinel-orange); padding: 15px; border-radius: 8px;">
                             <div class="mitre-id" style="color: var(--sentinel-orange); font-weight: 700; font-size: 0.9rem;">TA0040</div>
                             <div style="font-size: 0.85rem;">Impact</div>
                         </div>
@@ -1280,19 +1336,19 @@
                         program management and continuous improvement.
                     </p>
                     <div style="display: grid; gap: 10px;">
-                        <div class="skill-item" style="background: rgba(16, 188, 131, 0.1); border-left: 3px solid var(--defender-green);">
+                        <div class="skill-item" style="background: rgba(36, 103, 84, 0.1); border-left: 3px solid var(--defender-green);">
                             <strong>Identify:</strong> Asset management, risk assessment, governance
                         </div>
-                        <div class="skill-item" style="background: rgba(16, 188, 131, 0.1); border-left: 3px solid var(--defender-green);">
+                        <div class="skill-item" style="background: rgba(36, 103, 84, 0.1); border-left: 3px solid var(--defender-green);">
                             <strong>Protect:</strong> Access control, data security, protective technology
                         </div>
-                        <div class="skill-item" style="background: rgba(16, 188, 131, 0.1); border-left: 3px solid var(--defender-green);">
+                        <div class="skill-item" style="background: rgba(36, 103, 84, 0.1); border-left: 3px solid var(--defender-green);">
                             <strong>Detect:</strong> Continuous monitoring, detection processes
                         </div>
-                        <div class="skill-item" style="background: rgba(16, 188, 131, 0.1); border-left: 3px solid var(--defender-green);">
+                        <div class="skill-item" style="background: rgba(36, 103, 84, 0.1); border-left: 3px solid var(--defender-green);">
                             <strong>Respond:</strong> Incident response, communications, analysis
                         </div>
-                        <div class="skill-item" style="background: rgba(16, 188, 131, 0.1); border-left: 3px solid var(--defender-green);">
+                        <div class="skill-item" style="background: rgba(36, 103, 84, 0.1); border-left: 3px solid var(--defender-green);">
                             <strong>Recover:</strong> Recovery planning, improvements, communications
                         </div>
                     </div>
@@ -1305,19 +1361,19 @@
                         and ISO 27002 security controls for systematic risk management.
                     </p>
                     <div style="display: grid; gap: 10px;">
-                        <div class="skill-item" style="background: rgba(0, 212, 255, 0.1); border-left: 3px solid var(--accent-cyan);">
+                        <div class="skill-item" style="background: rgba(36, 79, 118, 0.08); border-left: 3px solid var(--accent-cyan);">
                             Information Security Policies & Organization
                         </div>
-                        <div class="skill-item" style="background: rgba(0, 212, 255, 0.1); border-left: 3px solid var(--accent-cyan);">
+                        <div class="skill-item" style="background: rgba(36, 79, 118, 0.08); border-left: 3px solid var(--accent-cyan);">
                             Access Control & Identity Management
                         </div>
-                        <div class="skill-item" style="background: rgba(0, 212, 255, 0.1); border-left: 3px solid var(--accent-cyan);">
+                        <div class="skill-item" style="background: rgba(36, 79, 118, 0.08); border-left: 3px solid var(--accent-cyan);">
                             Cryptography & Security Operations
                         </div>
-                        <div class="skill-item" style="background: rgba(0, 212, 255, 0.1); border-left: 3px solid var(--accent-cyan);">
+                        <div class="skill-item" style="background: rgba(36, 79, 118, 0.08); border-left: 3px solid var(--accent-cyan);">
                             Incident Management & Business Continuity
                         </div>
-                        <div class="skill-item" style="background: rgba(0, 212, 255, 0.1); border-left: 3px solid var(--accent-cyan);">
+                        <div class="skill-item" style="background: rgba(36, 79, 118, 0.08); border-left: 3px solid var(--accent-cyan);">
                             Compliance & Supplier Relationships
                         </div>
                     </div>
@@ -1330,13 +1386,13 @@
                         for effective cyber defense and risk reduction.
                     </p>
                     <div style="display: grid; gap: 10px;">
-                        <div class="skill-item" style="background: rgba(0, 120, 212, 0.1); border-left: 3px solid var(--ms-blue);">
+                        <div class="skill-item" style="background: rgba(40, 89, 132, 0.1); border-left: 3px solid var(--ms-blue);">
                             <strong>Basic Controls:</strong> Asset inventory, software management, data protection
                         </div>
-                        <div class="skill-item" style="background: rgba(0, 120, 212, 0.1); border-left: 3px solid var(--ms-blue);">
+                        <div class="skill-item" style="background: rgba(40, 89, 132, 0.1); border-left: 3px solid var(--ms-blue);">
                             <strong>Foundational:</strong> Access control, vulnerability management, log monitoring
                         </div>
-                        <div class="skill-item" style="background: rgba(0, 120, 212, 0.1); border-left: 3px solid var(--ms-blue);">
+                        <div class="skill-item" style="background: rgba(40, 89, 132, 0.1); border-left: 3px solid var(--ms-blue);">
                             <strong>Organizational:</strong> Security awareness, incident response, penetration testing
                         </div>
                     </div>
@@ -1385,7 +1441,7 @@
 
         <!-- Footer -->
         <footer>
-            <p>© 2026 Dilawar Hassan Shaikh | Microsoft Architect</p>
+            <p>© 2026 Dilawar Hassan Shaikh | Microsoft Cloud Solutions Architect</p>
             <p class="footer-quote">"Identity is the new control plane for modern enterprises."</p>
             <p style="margin-top: 30px; font-size: 0.9rem;">
                 Built with Microsoft Security principles • Zero Trust by Design
@@ -1393,104 +1449,5 @@
         </footer>
     </div>
 
-    <script>
-        // Create floating particles
-        function createParticles() {
-            const container = document.getElementById('particles');
-            const particleCount = 40;
-
-            for (let i = 0; i < particleCount; i++) {
-                const particle = document.createElement('div');
-                particle.className = 'particle';
-                
-                particle.style.left = `${Math.random() * 100}%`;
-                particle.style.top = `${Math.random() * 100}%`;
-                particle.style.animationDuration = `${Math.random() * 10 + 5}s`;
-                particle.style.animationDelay = `${Math.random() * 5}s`;
-                
-                const size = Math.random() * 4 + 2;
-                particle.style.width = `${size}px`;
-                particle.style.height = `${size}px`;
-                
-                container.appendChild(particle);
-            }
-        }
-
-        // Smooth scroll
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Intersection Observer for animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, {
-            threshold: 0.1
-        });
-
-        document.querySelectorAll('.section').forEach(section => {
-            observer.observe(section);
-        });
-
-        // Initialize
-        createParticles();
-
-        // Add parallax effect
-        window.addEventListener('scroll', () => {
-            const scrolled = window.pageYOffset;
-            const parallaxElements = document.querySelectorAll('.grid-background');
-            parallaxElements.forEach(element => {
-                element.style.transform = `translateY(${scrolled * 0.3}px)`;
-            });
-        });
-
-        // Dynamic stat counter
-        function animateCounter(element, target) {
-            let current = 0;
-            const increment = target / 50;
-            const timer = setInterval(() => {
-                current += increment;
-                if (current >= target) {
-                    element.textContent = target;
-                    clearInterval(timer);
-                } else {
-                    element.textContent = Math.floor(current);
-                }
-            }, 30);
-        }
-
-        // Trigger counter animation when visible
-        const statObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const numbers = entry.target.querySelectorAll('.stat-number');
-                    numbers.forEach(num => {
-                        const target = parseInt(num.textContent);
-                        if (!isNaN(target) && !num.classList.contains('animated')) {
-                            animateCounter(num, target);
-                            num.classList.add('animated');
-                        }
-                    });
-                }
-            });
-        });
-
-        const statsGrid = document.querySelector('.stats-grid');
-        if (statsGrid) statObserver.observe(statsGrid);
-    </script>
 </body>
 </html>
